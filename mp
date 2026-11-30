@@ -1860,6 +1860,6 @@ int main()
  * that I/we have not copied in part or whole or otherwise plagiarized the work of
  * other students and/or persons.
  *
- * Delos Santos, Diego (DLSU ID# <number>)
- * Cabalquinto, Sebastien Miguel (DLSU ID# <12412171)
+ * Delos Santos, Diego (DLSU ID# 12449636)
+ * Cabalquinto, Sebastien Miguel (DLSU ID# 12412171)
  */
